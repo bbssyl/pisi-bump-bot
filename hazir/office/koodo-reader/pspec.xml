@@ -15,7 +15,7 @@
         <Summary>A cross-platform ebook reader</Summary>
         <Summary xml:lang="tr">Platformlar arası bir e-kitap okuyucu</Summary>
         <Description>A cross-platform ebook reader</Description>
-        <Archive sha1sum="7a147d896d5ca6d586c5aa824b0bd7a83c4075f9" type="binary">https://github.com/troyeguo/koodo-reader/releases/download/v2.4.7/Koodo-Reader-2.4.7-x86_64.AppImage</Archive>
+        <Archive sha1sum="0bd3190ab2724887f3215cae12c838be1b4f6b71" type="binary">https://github.com/troyeguo/koodo-reader/releases/download/v2.4.9/Koodo-Reader-2.4.9-x86_64.AppImage</Archive>
         <!-- BuildDependencies>
             <Dependency>gtk2-devel</Dependency>
             <Dependency>libnotify-devel</Dependency>
@@ -67,9 +67,9 @@
 
     <History>
          <Update release="2">
-            <Date>2026-11-09</Date>
-            <Version>2.4.7</Version>
-            <Comment>Version bump to 2.4.7</Comment>
+            <Date>2026-11-30</Date>
+            <Version>2.4.9</Version>
+            <Comment>Version bump to 2.4.9</Comment>
             <Name>pisi-bump-bot</Name>
             <Email>pisi-bump-bot@users.noreply.github.com</Email>
         </Update>
