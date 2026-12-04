@@ -71,11 +71,11 @@
       "logic_version": 2
     },
     "multimedia/graphics/freecad": {
-      "version": "1.1.4",
+      "version": "26.3",
       "status": "basarisiz",
-      "date": "2026-10-08",
+      "date": "2026-12-04",
       "reason": null,
-      "run_id": "37782670830",
+      "run_id": "47256917164",
       "artifact_name": "derleme-multimedia-graphics-freecad",
       "attempts": 1,
       "logic_version": 2
@@ -151,11 +151,11 @@
       "logic_version": 2
     },
     "network/chat/mattermost": {
-      "version": "v6.4.0",
+      "version": "v6.4.1",
       "status": "basarili",
-      "date": "2026-11-17",
+      "date": "2026-12-04",
       "reason": null,
-      "run_id": "44007989574",
+      "run_id": "47256917164",
       "artifact_name": "derleme-network-chat-mattermost",
       "attempts": 1,
       "logic_version": 2

@@ -16,8 +16,8 @@
         
         <License>LGPL</License>
         <PartOf>Development</PartOf>
-        <Archive sha1sum="3a8b2bf4c422fdf4672eeb709a79fc0a4532ea4b" type="binary">
-            https://github.com/FreeCAD/FreeCAD/releases/download/1.1.4/FreeCAD_1.1.4-Linux-x86_64-py311.AppImage
+        <Archive sha1sum="a4b0712609d639abd51aa378c742e341720d8b0a" type="binary">
+            https://github.com/FreeCAD/FreeCAD/releases/download/26.3/FreeCAD_26.3-Linux-x86_64.AppImage
         </Archive>        
     </Source>
 
@@ -50,9 +50,9 @@
     
     <History>
         <Update release="4">
-            <Date>2026-10-08</Date>
-            <Version>1.1.4</Version>
-            <Comment>Version bump to 1.1.4</Comment>
+            <Date>2026-12-04</Date>
+            <Version>26.3</Version>
+            <Comment>Version bump to 26.3</Comment>
             <Name>pisi-bump-bot</Name>
             <Email>pisi-bump-bot@users.noreply.github.com</Email>
         </Update>
