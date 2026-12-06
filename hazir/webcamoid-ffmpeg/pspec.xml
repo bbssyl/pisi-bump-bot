@@ -12,7 +12,7 @@
         <IsA>app:gui</IsA>
         <Summary>Webcamoid, webcam capture application,with ffmpeg,for working with the Gstreamer use the Gstreamer version</Summary>
         <Description>Webcamoid is a full featured webcam capture application.</Description>
-        <Archive sha1sum="838f16fe215ec4b6d1c01e6a1c4c7a12a22081a4" type="targz">https://github.com/webcamoid/webcamoid/archive/9.4.0.tar.gz</Archive>
+        <Archive sha1sum="eaf55c836570732286e72300578ca7d95e2c88b6" type="targz">https://github.com/webcamoid/webcamoid/archive/10.0.0.tar.gz</Archive>
         <BuildDependencies>
             <Dependency>qt5-base-devel</Dependency>
             <Dependency>qt5-linguist</Dependency>
@@ -46,9 +46,9 @@
 
     <History>
         <Update release="3">
-            <Date>2026-10-08</Date>
-            <Version>9.4.0</Version>
-            <Comment>Version bump to 9.4.0</Comment>
+            <Date>2026-12-06</Date>
+            <Version>10.0.0</Version>
+            <Comment>Version bump to 10.0.0</Comment>
             <Name>pisi-bump-bot</Name>
             <Email>pisi-bump-bot@users.noreply.github.com</Email>
         </Update>

@@ -13,8 +13,8 @@
         <Summary xml:lang="tr">Yeni bir multiboot USB çözümü</Summary>
         <Description xml:lang="en">A new multiboot USB solution</Description>
         <Description xml:lang="tr">Yeni bir multiboot USB çözümü</Description>
-        <Archive sha1sum="867998f44397f9860cbb949cf80d205e7f6d212c" type="targz">
-            https://github.com/ventoy/Ventoy/releases/download/v1.1.18/ventoy-1.1.18-linux.tar.gz
+        <Archive sha1sum="58abd8985dbbd584d02def67a5a53623359e4bf2" type="targz">
+            https://github.com/ventoy/Ventoy/releases/download/v1.1.19/ventoy-1.1.19-linux.tar.gz
         </Archive>
     </Source>
     <!-- https://github.com/ventoy/Ventoy/ -->
@@ -41,9 +41,9 @@
 
     <History>
         <Update release="3">
-            <Date>2026-10-10</Date>
-            <Version>1.1.18</Version>
-            <Comment>Version bump to 1.1.18</Comment>
+            <Date>2026-12-06</Date>
+            <Version>1.1.19</Version>
+            <Comment>Version bump to 1.1.19</Comment>
             <Name>pisi-bump-bot</Name>
             <Email>pisi-bump-bot@users.noreply.github.com</Email>
         </Update>
