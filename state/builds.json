@@ -261,10 +261,10 @@
       "logic_version": 2
     },
     "util/admin/etcher": {
-      "version": "v2.1.9",
+      "version": "v2.1.12",
       "status": "hazirlanamadi",
-      "date": "2026-10-23",
-      "reason": "uygun dosya bulunamadı (adaylar: balena-etcher-2.1.9-1.x86_64.rpm, balena-etcher_2.1.9_amd64.deb, balenaEtcher-2.1.9-arm64.dmg, balenaEtcher-2.1.9-x64.dmg, balenaEtcher-2.1.9.Setup.exe)",
+      "date": "2026-12-08",
+      "reason": "uygun dosya bulunamadı (adaylar: balena-etcher-2.1.12-1.x86_64.rpm, balena-etcher_2.1.12_amd64.deb, Etcher-2.1.12-arm64.dmg, Etcher-2.1.12-x64.dmg, Etcher-2.1.12.Setup.exe)",
       "run_id": null,
       "artifact_name": null,
       "attempts": 1,

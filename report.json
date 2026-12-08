@@ -723,12 +723,12 @@
       "name": "etcher",
       "status": "eski",
       "current_version": "1.7.3",
-      "latest_version": "v2.1.9",
+      "latest_version": "v2.1.12",
       "upstream": "balena-io/etcher",
-      "release_url": "https://github.com/balena-io/etcher/releases/tag/v2.1.9",
+      "release_url": "https://github.com/balena-io/etcher/releases/tag/v2.1.12",
       "candidate_url": null,
       "candidate_sha1": null,
-      "detail": "uygun dosya bulunamadı (adaylar: balena-etcher-2.1.9-1.x86_64.rpm, balena-etcher_2.1.9_amd64.deb, balenaEtcher-2.1.9-arm64.dmg, balenaEtcher-2.1.9-x64.dmg, balenaEtcher-2.1.9.Setup.exe)",
+      "detail": "uygun dosya bulunamadı (adaylar: balena-etcher-2.1.12-1.x86_64.rpm, balena-etcher_2.1.12_amd64.deb, Etcher-2.1.12-arm64.dmg, Etcher-2.1.12-x64.dmg, Etcher-2.1.12.Setup.exe)",
       "recipe_path": "util/admin/etcher/pspec.xml"
     },
     {
