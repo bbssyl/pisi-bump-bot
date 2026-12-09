@@ -13,7 +13,7 @@
         <IsA>app:gui</IsA>
         <Summary>Wordpress Desktop a Control Panel for all your Wordpress Sites</Summary>
         <Description>A desktop app that gives WordPress a permanent home in your dock.You'll need a WordPress.com login.</Description>
-        <Archive sha1sum="8b8c73b508a56c4be0deae4354088415492b93ce" type="targz">https://github.com/Automattic/wp-desktop/releases/download/v8.2.6/wordpress.com-linux-x64-8.2.6.tar.gz</Archive>
+        <Archive sha1sum="de150e696efdc492f849ed8126b71c4d2232e7d6" type="targz">https://github.com/Automattic/wp-desktop/releases/download/v8.2.7/wordpress.com-linux-x64-8.2.7.tar.gz</Archive>
     </Source>
 
     <Package>
@@ -44,9 +44,9 @@
 
     <History>
         <Update release="6">
-            <Date>2026-11-24</Date>
-            <Version>8.2.6</Version>
-            <Comment>Version bump to 8.2.6</Comment>
+            <Date>2026-12-09</Date>
+            <Version>8.2.7</Version>
+            <Comment>Version bump to 8.2.7</Comment>
             <Name>pisi-bump-bot</Name>
             <Email>pisi-bump-bot@users.noreply.github.com</Email>
         </Update>
