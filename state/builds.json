@@ -111,20 +111,20 @@
       "logic_version": 2
     },
     "network/browser/brave": {
-      "version": "v1.100.62",
+      "version": "v1.101.63",
       "status": "basarili",
-      "date": "2026-12-03",
+      "date": "2026-12-10",
       "reason": null,
-      "run_id": "47025636643",
+      "run_id": "48462180843",
       "artifact_name": "derleme-network-browser-brave",
       "attempts": 1,
       "logic_version": 2
     },
     "network/browser/brave-nightly": {
-      "version": "v1.100.62",
+      "version": "v1.101.63",
       "status": "hazirlanamadi",
-      "date": "2026-12-03",
-      "reason": "uygun dosya bulunamadı (adaylar: brave-browser-1.100.62-1.aarch64.rpm, brave-browser-1.100.62-1.x86_64.rpm, brave-browser-1.100.62-linux-amd64.zip, brave-browser-1.100.62-linux-arm64.zip, Brave-Browser-arm64.dmg)",
+      "date": "2026-12-10",
+      "reason": "uygun dosya bulunamadı (adaylar: brave-browser-1.101.63-1.aarch64.rpm, brave-browser-1.101.63-1.x86_64.rpm, brave-browser-1.101.63-linux-amd64.zip, brave-browser-1.101.63-linux-arm64.zip, Brave-Browser-arm64.dmg)",
       "run_id": null,
       "artifact_name": null,
       "attempts": 1,
