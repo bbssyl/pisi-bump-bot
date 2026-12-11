@@ -101,11 +101,11 @@
       "logic_version": 2
     },
     "multimedia/tv/iptvnator": {
-      "version": "v0.25.0",
+      "version": "v0.26.0",
       "status": "basarisiz",
-      "date": "2026-11-09",
+      "date": "2026-12-11",
       "reason": null,
-      "run_id": "42554729817",
+      "run_id": "48703774531",
       "artifact_name": "derleme-multimedia-tv-iptvnator",
       "attempts": 1,
       "logic_version": 2
@@ -131,11 +131,11 @@
       "logic_version": 2
     },
     "network/browser/zen-browser": {
-      "version": "1.25.1b",
+      "version": "1.26b",
       "status": "basarili",
-      "date": "2026-12-06",
+      "date": "2026-12-11",
       "reason": null,
-      "run_id": "47601670309",
+      "run_id": "48703774531",
       "artifact_name": "derleme-network-browser-zen-browser",
       "attempts": 1,
       "logic_version": 2
