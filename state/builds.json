@@ -21,14 +21,14 @@
       "logic_version": 2
     },
     "game/emulator/atari800": {
-      "version": "ATARI800_7_2_1",
+      "version": "ATARI800_7_3_0",
       "status": "basarili",
-      "date": "2026-10-07",
+      "date": "2026-12-13",
       "reason": null,
-      "run_id": "37625455360",
+      "run_id": "49060097560",
       "artifact_name": "derleme-game-emulator-atari800",
-      "attempts": 0,
-      "logic_version": 1
+      "attempts": 1,
+      "logic_version": 2
     },
     "game/strategy/Dune2000": {
       "version": "release-20250330",
