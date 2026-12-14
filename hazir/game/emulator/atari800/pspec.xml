@@ -13,7 +13,7 @@
         <IsA>app:gui</IsA>
         <Summary>Atari800 simulation</Summary>
         <Description>An emulator of the Atari 800/800XL/130XE/5200 with various extensions</Description>
-        <Archive sha1sum="6947b59065bb7914d57d773d8f0607e35da4c2d7"  type="targz">https://github.com/atari800/atari800/releases/download/ATARI800_7_3_0/atari800-7.3.0-src.tgz</Archive>
+        <Archive sha1sum="e53cbffec87b5673b4fbad1e120f1337edd40dfd"  type="targz">https://github.com/atari800/atari800/releases/download/ATARI800_7_3_1/atari800-7.3.1-src.tgz</Archive>
         <BuildDependencies>
             <Dependency>libsdl2-devel</Dependency>
             <Dependency>libsdl-devel</Dependency>
@@ -53,9 +53,9 @@
 
     <History>
         <Update release="2">
-            <Date>2026-12-13</Date>
-            <Version>7.3.0</Version>
-                <Comment>Version bump to 7.3.0</Comment>
+            <Date>2026-12-14</Date>
+            <Version>7.3.1</Version>
+                <Comment>Version bump to 7.3.1</Comment>
             <Name>pisi-bump-bot</Name>
             <Email>pisi-bump-bot@users.noreply.github.com</Email>
         </Update>

@@ -21,11 +21,11 @@
       "logic_version": 2
     },
     "game/emulator/atari800": {
-      "version": "ATARI800_7_3_0",
+      "version": "ATARI800_7_3_1",
       "status": "basarili",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "reason": null,
-      "run_id": "49060097560",
+      "run_id": "49203494676",
       "artifact_name": "derleme-game-emulator-atari800",
       "attempts": 1,
       "logic_version": 2

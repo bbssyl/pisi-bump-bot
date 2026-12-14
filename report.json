@@ -459,10 +459,10 @@
       "name": "atari800",
       "status": "eski",
       "current_version": "5.2.0",
-      "latest_version": "ATARI800_7_3_0",
+      "latest_version": "ATARI800_7_3_1",
       "upstream": "atari800/atari800",
-      "release_url": "https://github.com/atari800/atari800/releases/tag/ATARI800_7_3_0",
-      "candidate_url": "https://github.com/atari800/atari800/releases/download/ATARI800_7_3_0/atari800-7.3.0-src.tgz",
+      "release_url": "https://github.com/atari800/atari800/releases/tag/ATARI800_7_3_1",
+      "candidate_url": "https://github.com/atari800/atari800/releases/download/ATARI800_7_3_1/atari800-7.3.1-src.tgz",
       "candidate_sha1": null,
       "detail": null,
       "recipe_path": "game/emulator/atari800/pspec.xml"
