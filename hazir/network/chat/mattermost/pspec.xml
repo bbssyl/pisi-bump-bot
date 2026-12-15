@@ -12,8 +12,8 @@
         <Description>Open source Slack-alternative in Golang and React</Description>
         <License>AGPL, Apache</License>
         <PartOf>Network</PartOf>
-        <Archive sha1sum="fb0f740399bc9ff13359824a2a242e1f47bf9a95" type="targz">
-            https://github.com/mattermost/desktop/releases/download/v6.4.1/mattermost-desktop-6.4.1-linux-x64.tar.gz
+        <Archive sha1sum="948524abb8f51f2d264a63413206412bc26fa0d6" type="targz">
+            https://github.com/mattermost/desktop/releases/download/v6.4.2/mattermost-desktop-6.4.2-linux-x64.tar.gz
         </Archive>        
     </Source>
     <!-- https://github.com/mattermost/desktop/releases -->
@@ -36,9 +36,9 @@
     
     <History> 
         <Update release="7">
-            <Date>2026-12-04</Date>
-            <Version>6.4.1</Version>
-            <Comment>Version bump to 6.4.1</Comment>
+            <Date>2026-12-15</Date>
+            <Version>6.4.2</Version>
+            <Comment>Version bump to 6.4.2</Comment>
             <Name>pisi-bump-bot</Name>
             <Email>pisi-bump-bot@users.noreply.github.com</Email>
         </Update>
