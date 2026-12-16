@@ -161,11 +161,11 @@
       "logic_version": 2
     },
     "network/mail/mailspring": {
-      "version": "1.26.2",
+      "version": "2.0.2",
       "status": "basarili",
-      "date": "2026-10-23",
+      "date": "2026-12-16",
       "reason": null,
-      "run_id": "39893683403",
+      "run_id": "49707239554",
       "artifact_name": "derleme-network-mail-mailspring",
       "attempts": 1,
       "logic_version": 2
