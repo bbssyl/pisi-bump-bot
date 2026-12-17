@@ -6,8 +6,8 @@
          <PartOf>Network</PartOf>
 -        <Archive sha1sum="dd169b92bdae41edc7a8d92cb6f9f8154d7f1916" type="targz">
 -            https://github.com/mattermost/desktop/releases/download/v6.1.0/mattermost-desktop-6.1.0-linux-x64.tar.gz
-+        <Archive sha1sum="948524abb8f51f2d264a63413206412bc26fa0d6" type="targz">
-+            https://github.com/mattermost/desktop/releases/download/v6.4.2/mattermost-desktop-6.4.2-linux-x64.tar.gz
++        <Archive sha1sum="143ffff3d33f9f5a2c6f90595a124cfdf2b65b96" type="targz">
++            https://github.com/mattermost/desktop/releases/download/v6.4.3/mattermost-desktop-6.4.3-linux-x64.tar.gz
          </Archive>        
      </Source>
      <!-- https://github.com/mattermost/desktop/releases -->
@@ -16,9 +16,9 @@
      
      <History> 
 +        <Update release="7">
-+            <Date>2026-12-15</Date>
-+            <Version>6.4.2</Version>
-+            <Comment>Version bump to 6.4.2</Comment>
++            <Date>2026-12-17</Date>
++            <Version>6.4.3</Version>
++            <Comment>Version bump to 6.4.3</Comment>
 +            <Name>pisi-bump-bot</Name>
 +            <Email>pisi-bump-bot@users.noreply.github.com</Email>
 +        </Update>
