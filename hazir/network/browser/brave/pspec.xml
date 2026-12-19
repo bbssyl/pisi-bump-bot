@@ -16,8 +16,8 @@
         <Summary xml:lang="tr">Varsayılan olarak reklamları ve takip kodlarını engelleyen bir web tarayıcısı</Summary>
         <Description xml:lang="en">A web browser that stops ads and trackers by default</Description>
         <Description xml:lang="tr">Varsayılan olarak reklamları ve takip kodlarını engelleyen bir web tarayıcısı</Description>
-        <Archive sha1sum="d4e19d8a03887b8da9a8f93b72a974fb16868a13" type="binary">
-           https://github.com/brave/brave-browser/releases/download/v1.101.66/brave-browser-1.101.66-linux-amd64.zip
+        <Archive sha1sum="edc6a38e0177a1f4d740b9ff14b3d1d3279d1c63" type="binary">
+           https://github.com/brave/brave-browser/releases/download/v1.101.67/brave-browser-1.101.67-linux-amd64.zip
         </Archive>
         <!-- https://github.com/brave/brave-browser/ -->
     </Source>
@@ -47,9 +47,9 @@
     </Package>
     <History>
         <Update release="4">
-            <Date>2026-12-17</Date>
-            <Version>1.101.66</Version>
-            <Comment>Version bump to 1.101.66</Comment>
+            <Date>2026-12-19</Date>
+            <Version>1.101.67</Version>
+            <Comment>Version bump to 1.101.67</Comment>
             <Name>pisi-bump-bot</Name>
             <Email>pisi-bump-bot@users.noreply.github.com</Email>
         </Update>

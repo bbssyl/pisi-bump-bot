@@ -111,31 +111,31 @@
       "logic_version": 2
     },
     "network/browser/brave": {
-      "version": "v1.101.66",
+      "version": "v1.101.67",
       "status": "basarili",
-      "date": "2026-12-17",
+      "date": "2026-12-19",
       "reason": null,
-      "run_id": "49964909199",
+      "run_id": "50435608079",
       "artifact_name": "derleme-network-browser-brave",
       "attempts": 1,
       "logic_version": 2
     },
     "network/browser/brave-nightly": {
-      "version": "v1.101.66",
+      "version": "v1.101.67",
       "status": "hazirlanamadi",
-      "date": "2026-12-17",
-      "reason": "uygun dosya bulunamadı (adaylar: brave-browser-1.101.66-1.aarch64.rpm, brave-browser-1.101.66-1.x86_64.rpm, brave-browser-1.101.66-linux-amd64.zip, brave-browser-1.101.66-linux-arm64.zip, Brave-Browser-arm64.dmg)",
+      "date": "2026-12-19",
+      "reason": "uygun dosya bulunamadı (adaylar: brave-browser-1.101.67-1.aarch64.rpm, brave-browser-1.101.67-1.x86_64.rpm, brave-browser-1.101.67-linux-amd64.zip, brave-browser-1.101.67-linux-arm64.zip, Brave-Browser-arm64.dmg)",
       "run_id": null,
       "artifact_name": null,
       "attempts": 1,
       "logic_version": 2
     },
     "network/browser/zen-browser": {
-      "version": "1.26b",
+      "version": "1.27b",
       "status": "basarili",
-      "date": "2026-12-11",
+      "date": "2026-12-19",
       "reason": null,
-      "run_id": "48703774531",
+      "run_id": "50435608079",
       "artifact_name": "derleme-network-browser-zen-browser",
       "attempts": 1,
       "logic_version": 2
