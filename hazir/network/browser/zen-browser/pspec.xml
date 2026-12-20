@@ -15,8 +15,8 @@
         <Description xml:lang="en">Zen Browser is a privacy-focused web browser based on Firefox with enhanced security features, improved performance, and a clean interface. Built for users who value privacy and want a distraction-free browsing experience without tracking.</Description>
         <Description xml:lang="tr">Zen Browser, gelişmiş güvenlik özellikleri, iyileştirilmiş performans ve temiz arayüze sahip, Firefox tabanlı gizlilik odaklı bir web tarayıcısıdır. Takip olmadan dikkat dağıtıcı olmayan gezinme deneyimi isteyen kullanıcılar için tasarlanmıştır.</Description>
        
-        <Archive sha1sum="abf5744155cb4ccc5361348cce95b797800de739" type="binary">
-           https://github.com/zen-browser/desktop/releases/download/1.27b/zen-x86_64.AppImage
+        <Archive sha1sum="3260c2fc6e36d0a31a8f86597884a93018a8fed6" type="binary">
+           https://github.com/zen-browser/desktop/releases/download/1.27.1b/zen-x86_64.AppImage
         </Archive>
     </Source>
     <!-- https://github.com/zen-browser/desktop/releases -->
@@ -46,9 +46,9 @@
 
     <History>
         <Update release="12">
-            <Date>2026-12-19</Date>
-            <Version>1.27</Version>
-            <Comment>Version bump to 1.27</Comment>
+            <Date>2026-12-20</Date>
+            <Version>1.27.1</Version>
+            <Comment>Version bump to 1.27.1</Comment>
             <Name>pisi-bump-bot</Name>
             <Email>pisi-bump-bot@users.noreply.github.com</Email>
         </Update>

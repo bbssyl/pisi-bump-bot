@@ -131,11 +131,11 @@
       "logic_version": 2
     },
     "network/browser/zen-browser": {
-      "version": "1.27b",
+      "version": "1.27.1b",
       "status": "basarili",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "reason": null,
-      "run_id": "50435608079",
+      "run_id": "50573897639",
       "artifact_name": "derleme-network-browser-zen-browser",
       "attempts": 1,
       "logic_version": 2
@@ -231,11 +231,11 @@
       "logic_version": 2
     },
     "tesseract": {
-      "version": "5.5.5",
+      "version": "5.5.6",
       "status": "basarisiz",
-      "date": "2026-11-27",
+      "date": "2026-12-20",
       "reason": null,
-      "run_id": "45932379251",
+      "run_id": "50573897639",
       "artifact_name": "derleme-tesseract",
       "attempts": 1,
       "logic_version": 2
