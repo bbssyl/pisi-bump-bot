@@ -291,11 +291,11 @@
       "logic_version": 2
     },
     "wordpress-desktop": {
-      "version": "v8.2.7",
+      "version": "v8.2.8",
       "status": "basarili",
-      "date": "2026-12-09",
+      "date": "2026-12-22",
       "reason": null,
-      "run_id": "48218708217",
+      "run_id": "50960144244",
       "artifact_name": "derleme-wordpress-desktop",
       "attempts": 1,
       "logic_version": 2
