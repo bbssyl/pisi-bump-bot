@@ -11,11 +11,11 @@
       "logic_version": 2
     },
     "editor/obsidian": {
-      "version": "v1.15.1",
+      "version": "v1.16.2",
       "status": "basarili",
-      "date": "2026-11-13",
+      "date": "2026-12-23",
       "reason": null,
-      "run_id": "43356851987",
+      "run_id": "51234537964",
       "artifact_name": "derleme-editor-obsidian",
       "attempts": 1,
       "logic_version": 2
@@ -111,20 +111,20 @@
       "logic_version": 2
     },
     "network/browser/brave": {
-      "version": "v1.101.67",
+      "version": "v1.101.68",
       "status": "basarili",
-      "date": "2026-12-19",
+      "date": "2026-12-23",
       "reason": null,
-      "run_id": "50435608079",
+      "run_id": "51234537964",
       "artifact_name": "derleme-network-browser-brave",
       "attempts": 1,
       "logic_version": 2
     },
     "network/browser/brave-nightly": {
-      "version": "v1.101.67",
+      "version": "v1.101.68",
       "status": "hazirlanamadi",
-      "date": "2026-12-19",
-      "reason": "uygun dosya bulunamadı (adaylar: brave-browser-1.101.67-1.aarch64.rpm, brave-browser-1.101.67-1.x86_64.rpm, brave-browser-1.101.67-linux-amd64.zip, brave-browser-1.101.67-linux-arm64.zip, Brave-Browser-arm64.dmg)",
+      "date": "2026-12-23",
+      "reason": "uygun dosya bulunamadı (adaylar: brave-browser-1.101.68-1.aarch64.rpm, brave-browser-1.101.68-1.x86_64.rpm, brave-browser-1.101.68-linux-amd64.zip, brave-browser-1.101.68-linux-arm64.zip, Brave-Browser-arm64.dmg)",
       "run_id": null,
       "artifact_name": null,
       "attempts": 1,
