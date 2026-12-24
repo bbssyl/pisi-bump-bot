@@ -6,8 +6,8 @@
          <Description>A beautiful, fast and maintained fork of Nylas Mail by one of the original authors..</Description>
 -        <Archive sha1sum="251e33fdcbab7ae7e5117fd6e9b783be0f899059" type="binary">
 -            https://github.com/Foundry376/Mailspring/releases/download/1.19.0/mailspring-1.19.0-amd64.deb
-+        <Archive sha1sum="9470215d6bcd70abf07ff71b24fa675c53455164" type="binary">
-+            https://github.com/Foundry376/Mailspring/releases/download/2.0.2/mailspring-2.0.2-amd64.deb
++        <Archive sha1sum="19a102af5e66f1c63ef0f8db3632d0b1cd34133d" type="binary">
++            https://github.com/Foundry376/Mailspring/releases/download/2.0.3/mailspring-2.0.3-amd64.deb
          </Archive>
      </Source>
      <!-- https://github.com/Foundry376/Mailspring/releases -->
@@ -16,9 +16,9 @@
      <History>
      
 +        <Update release="10">
-+            <Date>2026-12-16</Date>
-+            <Version>2.0.2</Version>
-+            <Comment>Version bump to 2.0.2</Comment>
++            <Date>2026-12-24</Date>
++            <Version>2.0.3</Version>
++            <Comment>Version bump to 2.0.3</Comment>
 +            <Name>pisi-bump-bot</Name>
 +            <Email>pisi-bump-bot@users.noreply.github.com</Email>
 +        </Update>

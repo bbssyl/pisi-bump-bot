@@ -131,11 +131,11 @@
       "logic_version": 2
     },
     "network/browser/zen-browser": {
-      "version": "1.27.1b",
+      "version": "1.28b",
       "status": "basarili",
-      "date": "2026-12-20",
+      "date": "2026-12-24",
       "reason": null,
-      "run_id": "50573897639",
+      "run_id": "51497465872",
       "artifact_name": "derleme-network-browser-zen-browser",
       "attempts": 1,
       "logic_version": 2
@@ -161,11 +161,11 @@
       "logic_version": 2
     },
     "network/mail/mailspring": {
-      "version": "2.0.2",
+      "version": "2.0.3",
       "status": "basarili",
-      "date": "2026-12-16",
+      "date": "2026-12-24",
       "reason": null,
-      "run_id": "49707239554",
+      "run_id": "51497465872",
       "artifact_name": "derleme-network-mail-mailspring",
       "attempts": 1,
       "logic_version": 2
@@ -181,11 +181,11 @@
       "logic_version": 2
     },
     "office/koodo-reader": {
-      "version": "v2.4.9",
+      "version": "v2.5.1",
       "status": "basarisiz",
-      "date": "2026-11-30",
+      "date": "2026-12-24",
       "reason": null,
-      "run_id": "46345279918",
+      "run_id": "51497465872",
       "artifact_name": "derleme-office-koodo-reader",
       "attempts": 1,
       "logic_version": 2
