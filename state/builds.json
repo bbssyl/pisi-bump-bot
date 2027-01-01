@@ -21,11 +21,11 @@
       "logic_version": 2
     },
     "game/emulator/atari800": {
-      "version": "ATARI800_7_3_2",
+      "version": "ATARI800_7_3_3",
       "status": "basarili",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "reason": null,
-      "run_id": "52891393062",
+      "run_id": "53080080446",
       "artifact_name": "derleme-game-emulator-atari800",
       "attempts": 1,
       "logic_version": 2
@@ -181,11 +181,11 @@
       "logic_version": 2
     },
     "office/koodo-reader": {
-      "version": "v2.5.1",
+      "version": "v2.5.2",
       "status": "basarisiz",
-      "date": "2026-12-24",
+      "date": "2027-01-01",
       "reason": null,
-      "run_id": "51497465872",
+      "run_id": "53080080446",
       "artifact_name": "derleme-office-koodo-reader",
       "attempts": 1,
       "logic_version": 2
