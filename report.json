@@ -1683,10 +1683,10 @@
       "name": "tesseract",
       "status": "eski",
       "current_version": "4.0.0",
-      "latest_version": "5.5.6",
+      "latest_version": "5.5.7",
       "upstream": "tesseract-ocr/tesseract",
-      "release_url": "https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.6",
-      "candidate_url": "https://github.com/tesseract-ocr/tesseract/archive/5.5.6.tar.gz",
+      "release_url": "https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.7",
+      "candidate_url": "https://github.com/tesseract-ocr/tesseract/archive/5.5.7.tar.gz",
       "candidate_sha1": null,
       "detail": null,
       "recipe_path": "tesseract/pspec.xml"
